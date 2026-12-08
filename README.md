@@ -15,7 +15,9 @@ LYNN es un agente conversacional portable. Te acompaña en la creación, revisi�
 Conocé qué es LYNN, qué incluye y cómo adaptarlo a tu identidad editorial en 3 minutos y 6 segundos. Video sin narración, con tiempos de lectura adaptados a cada filmina.
 
 <!-- PUBLICACIÓN: sustituir solamente la línea siguiente por la URL de adjunto de video generada por GitHub (en línea independiente). Conservar PDF y enlaces alternativos debajo. -->
-[![Ver video de presentación de LYNN](assets/PORTADA_VIDEO_LYNN.jpg)](assets/LYNN_1.0_Video_README.mp4)
+https://github.com/user-attachments/assets/6bbf1eea-746b-4207-8a9b-56356bb4bdbb
+
+
 
 **[Descargar presentación en PDF (10 filminas)](docs/LYNN_1.0_Presentacion.pdf?raw=true)**
 
