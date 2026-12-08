@@ -6,7 +6,7 @@
 
 LYNN es un agente conversacional portable. Te acompaña en la creación, revisión y organización de contenidos de divulgación científica, con una biblioteca de 31 manuales, personalización editorial y Tutor IA. Funciona dentro de un asistente de IA generativa que reúna los requisitos de acceso y sincronización; no es una aplicación independiente.
 
-[**Descargar LYNN desde Releases**](../../releases) · [Video de presentación](#conocé-lynn-en-video) · [Guía rápida](#empezá-con-lynn) · [Qué podés hacer](#explorá-lynn) · [Ayuda y requisitos](docs/AYUDA_Y_REQUISITOS.md) · [Comunidad LYNN](#comunidad-lynn--tu-experiencia-nos-ayuda-a-mejorar)
+[**Descargar LYNN 1.0 (ZIP)**](https://github.com/migarciab/ADAPTA-IA-LYNN/releases/download/v1.0/LYNN_Usuarios_1.0_Final.zip) · [Video de presentación](#conocé-lynn-en-video) · [Guía rápida](#empezá-con-lynn) · [Qué podés hacer](#explorá-lynn) · [Ayuda y requisitos](docs/AYUDA_Y_REQUISITOS.md) · [Comunidad LYNN](#comunidad-lynn--tu-experiencia-nos-ayuda-a-mejorar)
 
 ---
 
