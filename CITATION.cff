@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Si utilizás LYNN, citá esta versión y declará el uso concreto de IA cuando corresponda."
+title: "ADAPTA IA - LYNN"
+type: software
+authors:
+  - family-names: "García Betoño"
+    given-names: "María Inés"
+version: "1.0"
+abstract: "Agente editorial conversacional y portable de divulgación científica. Powered by INETOPIA. Diciembre de 2026. Consultá LICENSE.md para el alcance de la licencia."
